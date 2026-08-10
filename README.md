@@ -1,5 +1,7 @@
 Here are **100 portfolio-ready FDE projects**, progressing from foundational implementations to enterprise-grade AI deployments.
 
+Course: https://www.udemy.com/course/forward-deployed-engineer-mastery/?referralCode=CE6624B7C4B7540E2327
+
 ## 1. Customer Problem Solving & Rapid Prototyping
 
 1. **Customer Support Ticket Triage System**
